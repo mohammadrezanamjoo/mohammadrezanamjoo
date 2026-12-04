@@ -1,4 +1,4 @@
-# Hi, I'm Mohammadreza Namjoo 👋
+# Hi, I'm Ramin (Mohammadreza) Namjoo 👋
 
 I'm a passionate Blockchain Developer and Full Stack Developer. Welcome to my GitHub profile!
 
