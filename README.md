@@ -1,10 +1,8 @@
 <div align="center">
 
-# Mohammadreza (Ramin) Namjoo 👋
+# Ramin (Mohammadreza) Namjoo 
 
 ### Backend Engineer · Distributed Systems · Blockchain · Graph Intelligence
-
-**I turn coffee into code, complex problems into systems, and bugs into character development.** ☕🐛
 
 <p>
 <a href="https://mnamjoo.ir"><img src="https://img.shields.io/badge/Website-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
