@@ -1,89 +1,391 @@
-# Hi, I'm Ramin (Mohammadreza) Namjoo 👋
+<div align="center">
 
-I'm a passionate Blockchain Developer and Full Stack Developer. Welcome to my GitHub profile!
+# Mohammadreza (Ramin) Namjoo 👋
 
-🌐 **Website:** [https://mnamjoo.ir](https://mnamjoo.ir)
-📧 **Email:** [mohammadrezanamjoo.cs@gmail.com](mailto:mohammadrezanamjoo.cs@gmail.com)
-📱 **LinkedIn:** [mohammadreza-namjoo-4376b3198](https://www.linkedin.com/in/mohammadreza-namjoo-4376b3198/)
+### Backend Engineer · Distributed Systems · Blockchain · Graph Intelligence
 
-## 🚀 About Me
+**I turn coffee into code, complex problems into systems, and bugs into character development.** ☕🐛
 
-I'm a blockchain enthusiast and a full stack developer with a love for cutting-edge technologies. I enjoy creating decentralized applications (DApps) and contributing to open-source projects. My goal is to make a positive impact on the world through technology.
+<p>
+<a href="https://mnamjoo.ir"><img src="https://img.shields.io/badge/Website-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/ramin-namjoo-4376b3198/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:ramin.namjoo@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
 
-## 💼 Skills
+![Profile Views](https://komarev.com/ghpvc/?username=mohammadrezanamjoo&style=flat-square&color=blue)
 
-### Full Stack Development
-- Frontend: HTML, CSS, React.js
-- Backend: Node.js, Express.js, Django
-- Database: MongoDB, MySQL, PostgreSQL, Redis
-- API Development: RESTful APIs, GraphQL
+</div>
 
-### Blockchain Development
-- Smart Contracts: Solidity, Web3.js, Hyperledger , Stellar
+---
 
-### Programming Languages
-- C++, Javascript, Python
+## 👨‍💻 Who Am I?
 
-### Databases
-- SQL Databases: MySQL, PostgreSQL, SQLite
-- NoSQL Databases: MongoDB, CouchDB
-- In-memory Databases: Redis
+I'm a Backend Software Engineer with **7+ years of experience** building scalable applications, distributed systems, financial technology platforms, and blockchain-based solutions.
 
-### Version Control
-- Collaboration: Git, GitHub, GitLab
+I enjoy working on problems where software engineering meets complexity: high-throughput systems, asynchronous processing, database optimization, blockchain infrastructure, and graph-based intelligence.
 
-### Cloud Services
-- AWS
+Throughout my career, I've contributed to production platforms serving hundreds of thousands of users, developed event-driven architectures processing millions of messages daily, and worked on systems across fintech, cryptocurrency, and cloud infrastructure.
 
-### Containerization and Orchestration
-- Docker, Kubernetes
+Currently, I'm pursuing a **PhD in Computer Engineering at Universidad Complutense de Madrid (UCM), Spain**, researching explainable graph intelligence, blockchain governance, and socio-economic networks.
 
-### Testing
-- Unit Testing: Jest 
-- End-to-End Testing: Cypress
+### A little more about me:
 
-### CI/CD
-- Continuous Integration: Jenkins
-- Deployment: Heroku, Netlify
+- 🏗️ I design and build backend systems that need to scale.
+- ⚡ Distributed systems and performance optimization are my playground.
+- 🔗 Blockchain is where my engineering and research interests meet.
+- 🧠 I enjoy graph theory, temporal networks, and explainable AI.
+- 🤖 I use AI coding assistants, but I still read the code they write. Seriously.
+- 🌍 Currently building, researching, and occasionally debugging in Madrid, Spain.
 
-### API Documentation
-- Swagger, Postman
+---
 
-### Security
-- OAuth, JWT
+## 📊 Engineering in Numbers
 
-### Project Management Tools
-- Jira, Trello
+<div align="center">
 
-### Technical Skills
-- Algorithm design and implementation , Data structures , Operating Systems , Distributed systems
+| 7+ | 300K+ | Millions | 13 |
+|:---:|:---:|:---:|:---:|
+| Years of Experience | Users Served | Daily Messages | Regions Supported |
 
-### Soft Skills
-- Effective Communication
-- Team Collaboration
-- Problem Solving
-- Agile/Scrum Methodologies
+</div>
 
+Some highlights:
 
-## 📂 My Projects
+- 🚀 Backend engineering for cloud platforms serving 120,000+ users and businesses.
+- 📈 Financial technology systems serving more than 300,000 users.
+- ⚙️ High-throughput messaging and event-driven workflows using Kafka and Redis.
+- ⚡ 10% improvement in real-time financial-data processing.
+- 🔗 Blockchain integrations for financial asset tokenization.
+- 👥 Experience collaborating with Web, Infrastructure, and DevOps teams.
 
-Here are some of the projects I've worked on:
+---
 
-- Hamrahbours App: Developed for Iran's stock market companies, this app serves over 300,000 users, managing complex data processing tasks. It includes a PWA and an Android version, simplifying processes for companies and investors.
-  
-- Shahnegar App: An app that automates the weaving of Iranian traditional carpets and rugs, featuring a weaver app and a producer dashboard for tracking progress and financials.
-  
-- Whale (Nahang) App: A web-based crypto trade assistant that includes portfolio management, on-chain data, market analyses, notifications, and AI analyses. It was developed using NodeJS, ReactJS, MongoDB, MySQL, RabbitMQ, and Kubernetes.
-  
-- Magnetxt App: A backend system for a trade assistant and auto trade system for cryptocurrencies, featuring AI-based algorithms and telegram bots. It is currently in the beta test stage.
-  
-- Tali App: A blockchain-based application that tokenizes states using Hyperledger and Stellar, enabling users to invest in the property market regardless of their financial level.
+## 🛠️ My Toolbox
 
+### Languages
 
-## 🤝 Let's Connect
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,ts,go,cpp"/>
+</p>
 
-I'm always open to collaborating on exciting projects and networking with fellow developers. Feel free to reach out!
+### Backend & Architecture
 
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,nestjs"/>
+</p>
 
-Thanks for visiting my GitHub profile! ✨
+- REST APIs & GraphQL
+- Microservices
+- Distributed Systems
+- Event-Driven Architecture
+- Background Processing
+- System Design
+- Performance Optimization
 
+### Databases & Messaging
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka"/>
+</p>
+
+- PostgreSQL & MySQL
+- MongoDB & CouchDB
+- Redis
+- Kafka
+- RabbitMQ
+- Query Optimization & Caching
+
+### Blockchain & Web3
+
+<p>
+<img src="https://skillicons.dev/icons?i=solidity,ethereum"/>
+</p>
+
+- Ethereum
+- Hyperledger Fabric
+- Stellar
+- Smart Contracts
+- Web3.js
+- Asset Tokenization
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,html,css"/>
+</p>
+
+### Infrastructure & DevOps
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,linux,nginx,gitlab,githubactions"/>
+</p>
+
+- Docker & Kubernetes
+- Linux
+- CI/CD
+- AWS & Azure
+- Nginx
+- Production Deployment & Monitoring
+
+### Testing & AI-Assisted Engineering
+
+- Jest, Mocha, Pytest, Cypress
+- Unit, Integration & End-to-End Testing
+- OpenAI Codex
+- Claude Code
+- AI-assisted implementation and refactoring
+- Test generation and debugging
+- Code review and engineering judgment
+
+---
+
+## 🚀 Featured Projects
+
+Things I've built, researched, or am currently building.
+
+### ⚙️ FlowForge
+**Distributed Workflow & Job Processing Engine**
+
+`Go` `PostgreSQL` `Redis` `Docker` `React` `TypeScript`
+
+> Making background jobs behave, even when everything else doesn't.
+
+An open-source distributed job processing and workflow orchestration engine.
+
+The project explores the engineering challenges behind reliable background processing and distributed execution.
+
+Planned capabilities:
+
+- Distributed job queues
+- Worker coordination and management
+- Retry policies and exponential backoff
+- Dead Letter Queues
+- Scheduled and delayed jobs
+- Workflow orchestration
+- Fault recovery and execution monitoring
+- Throughput and latency benchmarking
+
+**Focus:** Distributed Systems, Reliability Engineering, Concurrency, Fault Tolerance.
+
+Status: 🚧 Under Development
+
+---
+
+### 🔍 QueryLens
+**Database Performance Analysis & Optimization Platform**
+
+`Python` `FastAPI` `PostgreSQL` `React` `TypeScript`
+
+> Because slow queries deserve an investigation, not a resignation.
+
+An open-source database performance analysis platform designed to help developers understand what makes their SQL queries slow.
+
+Planned capabilities:
+
+- SQL query analysis
+- PostgreSQL execution plan visualization
+- Sequential scan detection
+- Index analysis
+- Query performance comparison
+- Rule-based optimization recommendations
+- Historical query performance tracking
+- Reproducible benchmarking
+
+**Focus:** Database Engineering, Query Optimization, Performance Analysis.
+
+Status: 🚧 Under Development
+
+---
+
+### 🔬 TGAP – Temporal Graph Additive Explanations
+**Research Software Platform**
+
+> Making complex temporal graph models easier to understand.
+
+A research-oriented platform for explainability in temporal graph models.
+
+- Interactive temporal graph modeling.
+- Graph intervention mechanisms.
+- Edge addition, edge removal, and bridge widening.
+- Evaluation against temporal predictions and network resilience.
+
+**Focus:** Graph Intelligence, Temporal Graphs, Explainable AI.
+
+---
+
+### 🐋 Whale (Nahang)
+**Cryptocurrency Trading Assistant**
+
+`Node.js` `React` `MongoDB` `MySQL` `RabbitMQ` `Kubernetes`
+
+A web-based cryptocurrency trading and analysis platform.
+
+- Portfolio management.
+- On-chain data analysis.
+- Market analytics and notifications.
+- Automated trading capabilities.
+- Backend services and data processing infrastructure.
+
+---
+
+### ⚡ Magnetxt
+**Cryptocurrency Trading Platform**
+
+A backend system for cryptocurrency trading and automated execution.
+
+- Integrated 20 major cryptocurrency exchanges.
+- Built exchange API integrations and trading workflows.
+- Supported more than 5,000 distinct requests per day.
+- Developed backend services for automated trading.
+
+---
+
+### 📈 VijiAI
+**Automated Trading Assistant**
+
+- Optimized microservices and market-data workflows.
+- Improved trade execution time by 35%.
+- Developed backend components for automated trading bots.
+
+---
+
+### 🏠 Tali
+**Real Estate Tokenization Platform**
+
+- Integrated Hyperledger and Ethereum components.
+- Enabled fractional real-estate ownership.
+- Supported investment starting from $10.
+
+---
+
+### 🧶 Shahnegar
+**Blockchain-Powered Manufacturing Platform**
+
+- Developed a weaver application and producer dashboard.
+- Implemented production tracking and financial management.
+- Integrated blockchain-based traceability and authentication.
+- Contributed to a 30% improvement in production-cycle efficiency.
+
+---
+
+### 📊 Hamrahbours
+**Financial Market Platform**
+
+- Backend development for a platform serving 300,000+ users.
+- Financial data processing and API integration.
+- PWA and Android application infrastructure.
+
+---
+
+## 🔬 Research & Academic Interests
+
+Currently contributing to the **CATALYST research project** at Universidad Complutense de Madrid.
+
+My research interests include:
+
+- Graph Neural Networks (GNNs)
+- Temporal Graph Neural Networks (TGNNs)
+- Explainable Artificial Intelligence
+- Blockchain Governance
+- Decentralized Autonomous Organizations
+- Socio-economic Networks
+- Graph-Based Resilience Analysis
+- Network Science
+
+### Publications & Research
+
+- **Smart Waste Management Using Blockchain** – IEEE IT Professional (2021).
+- Explaining Trust Networks on Decentralized Finance Through Concept-Aware Temporal Graph Transformations – Manuscript under review.
+- CETG: A Concept-Level Perturbation Framework for Explaining Temporal Graph Models – Manuscript under review.
+- Understanding the Evolution of DAO Governance Through Explainable Temporal Graph Models – Manuscript under review.
+
+---
+
+## 🧪 Developer Status
+
+```text
+┌─────────────────────────────────────────────┐
+│             DEVELOPER STATUS                 │
+├─────────────────────────────────────────────┤
+│                                             │
+│  🔭 Currently building: FlowForge           │
+│  🔍 Currently exploring: QueryLens          │
+│  🧠 Researching: Temporal Graph Intelligence│
+│  🐛 Hunting: That one impossible bug        │
+│  ☕ Fuel: Coffee                            │
+│  🌍 Location: Madrid, Spain                 │
+│                                             │
+│  Status: Compiling... █████████░ 90%        │
+│                                             │
+│  Warning: Sleep process not responding.    │
+└─────────────────────────────────────────────┘
+```
+
+---
+
+## 💡 A Few Engineering Beliefs
+
+- If it works on my machine, let's try Docker.
+- There is no such thing as a small database problem.
+- Every distributed system eventually teaches you humility.
+- Good documentation is cheaper than explaining things 20 times.
+- `console.log()` is not a monitoring strategy.
+- Premature optimization is bad. Ignoring performance forever is worse.
+- AI can write code. Engineers are still responsible for shipping it.
+
+---
+
+## 📈 GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mohammadrezanamjoo&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadrezanamjoo&layout=compact&hide_border=true&theme=tokyonight"/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=mohammadrezanamjoo&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🌱 Always Learning
+
+Currently exploring:
+
+- Advanced distributed systems.
+- High-performance backend architectures.
+- Temporal graph learning.
+- Explainable AI.
+- Blockchain governance.
+- AI-assisted software engineering.
+
+---
+
+## 🤝 Let's Build Something Interesting
+
+I'm always open to:
+
+- Interesting engineering challenges.
+- Open-source collaboration.
+- Research partnerships.
+- Backend and distributed systems opportunities.
+- Blockchain and graph intelligence projects.
+
+<p align="center">
+<a href="https://mnamjoo.ir">🌐 Website</a> •
+<a href="https://www.linkedin.com/in/ramin-namjoo-4376b3198/">💼 LinkedIn</a> •
+<a href="mailto:ramin.namjoo@gmail.com">📧 Email</a>
+</p>
+
+<div align="center">
+
+### Thanks for visiting! 👨‍💻
+
+**Build boldly. Debug patiently. Ship responsibly.**
+
+*And remember: it's always DNS. Until proven otherwise.* 😄
+
+⭐ Feel free to explore my repositories, open issues, or contribute!
+
+</div>
