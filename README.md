@@ -10,8 +10,6 @@
 <a href="mailto:ramin.namjoo@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=mohammadrezanamjoo&style=flat-square&color=blue)
-
 </div>
 
 ---
