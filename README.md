@@ -333,19 +333,7 @@ My research interests include:
 - Premature optimization is bad. Ignoring performance forever is worse.
 - AI can write code. Engineers are still responsible for shipping it.
 
----
 
-## 📈 GitHub Statistics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mohammadrezanamjoo&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadrezanamjoo&layout=compact&hide_border=true&theme=tokyonight"/>
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=mohammadrezanamjoo&theme=tokyonight&hide_border=true"/>
-
-</div>
 
 ---
 
