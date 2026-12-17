@@ -39,6 +39,42 @@ Currently, I'm pursuing a **PhD in Computer Engineering at Universidad Compluten
 
 ---
 
+## 🖥️ Developer Terminal
+
+```bash
+$ whoami
+
+Mohammadreza Namjoo
+Backend Software Engineer
+
+$ location
+Madrid, Spain 🇪🇸
+
+$ experience
+7+ years building software
+
+$ currently_building
+FlowForge
+QueryLens
+
+$ research
+Temporal Graph Intelligence
+Blockchain Governance
+Explainable AI
+
+$ favorite_tools
+Python | TypeScript | Node.js
+PostgreSQL | Redis | Kafka | Docker
+
+$ coffee --status
+████████████████ 100%
+
+$ sleep --status
+Process not found.
+```
+
+---
+
 ## 📊 Engineering in Numbers
 
 <div align="center">
@@ -62,16 +98,16 @@ Some highlights:
 
 ## 🛠️ My Toolbox
 
-### Languages
+### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,js,ts,go,cpp"/>
+<img src="https://skillicons.dev/icons?i=python,js,ts,cpp"/>
 </p>
 
 ### Backend & Architecture
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,nestjs"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django"/>
 </p>
 
 - REST APIs & GraphQL
@@ -144,6 +180,7 @@ Some highlights:
 Things I've built, researched, or am currently building.
 
 ### ⚙️ FlowForge
+
 **Distributed Workflow & Job Processing Engine**
 
 `Go` `PostgreSQL` `Redis` `Docker` `React` `TypeScript`
@@ -172,6 +209,7 @@ Status: 🚧 Under Development
 ---
 
 ### 🔍 QueryLens
+
 **Database Performance Analysis & Optimization Platform**
 
 `Python` `FastAPI` `PostgreSQL` `React` `TypeScript`
@@ -198,6 +236,7 @@ Status: 🚧 Under Development
 ---
 
 ### 🔬 TGAP – Temporal Graph Additive Explanations
+
 **Research Software Platform**
 
 > Making complex temporal graph models easier to understand.
@@ -214,6 +253,7 @@ A research-oriented platform for explainability in temporal graph models.
 ---
 
 ### 🐋 Whale (Nahang)
+
 **Cryptocurrency Trading Assistant**
 
 `Node.js` `React` `MongoDB` `MySQL` `RabbitMQ` `Kubernetes`
@@ -229,6 +269,7 @@ A web-based cryptocurrency trading and analysis platform.
 ---
 
 ### ⚡ Magnetxt
+
 **Cryptocurrency Trading Platform**
 
 A backend system for cryptocurrency trading and automated execution.
@@ -241,6 +282,7 @@ A backend system for cryptocurrency trading and automated execution.
 ---
 
 ### 📈 VijiAI
+
 **Automated Trading Assistant**
 
 - Optimized microservices and market-data workflows.
@@ -250,6 +292,7 @@ A backend system for cryptocurrency trading and automated execution.
 ---
 
 ### 🏠 Tali
+
 **Real Estate Tokenization Platform**
 
 - Integrated Hyperledger and Ethereum components.
@@ -259,6 +302,7 @@ A backend system for cryptocurrency trading and automated execution.
 ---
 
 ### 🧶 Shahnegar
+
 **Blockchain-Powered Manufacturing Platform**
 
 - Developed a weaver application and producer dashboard.
@@ -269,6 +313,7 @@ A backend system for cryptocurrency trading and automated execution.
 ---
 
 ### 📊 Hamrahbours
+
 **Financial Market Platform**
 
 - Backend development for a platform serving 300,000+ users.
@@ -301,24 +346,55 @@ My research interests include:
 
 ---
 
-## 🧪 Developer Status
+## 🎮 Developer RPG Character
+
+<div align="center">
+
+### PLAYER PROFILE
+
+| Attribute | Character Stats |
+|:---|:---|
+| 🧑 Class | Backend Engineer |
+| ⭐ Level | 7+ Years |
+| 🌍 Location | Madrid, Spain |
+| ⚔️ Main Weapon | Python & TypeScript |
+| 🛡️ Defense | Distributed Systems |
+| 🧠 Intelligence | Graph Theory & Algorithms |
+| 🔗 Special Ability | Blockchain Engineering |
+| ☕ Energy Source | Coffee |
+
+</div>
+
+**Skill Tree**
 
 ```text
-┌─────────────────────────────────────────────┐
-│             DEVELOPER STATUS                 │
-├─────────────────────────────────────────────┤
-│                                             │
-│  🔭 Currently building: FlowForge           │
-│  🔍 Currently exploring: QueryLens          │
-│  🧠 Researching: Temporal Graph Intelligence│
-│  🐛 Hunting: That one impossible bug        │
-│  ☕ Fuel: Coffee                            │
-│  🌍 Location: Madrid, Spain                 │
-│                                             │
-│  Status: Compiling... █████████░ 90%        │
-│                                             │
-│  Warning: Sleep process not responding.    │
-└─────────────────────────────────────────────┘
+Backend Engineering     ██████████  EXPERT
+Distributed Systems     ██████████  EXPERT
+Database Engineering    █████████░  ADVANCED
+Blockchain Development  █████████░  ADVANCED
+Graph Intelligence      ████████░░  RESEARCH
+Frontend Development    ███████░░░  EXPERIENCED
+```
+
+*Warning: Skill levels are RPG-style fun, not formal certifications.* 😄
+
+---
+
+## 🎯 Current Missions
+
+```text
+╔══════════════════════════════════════════╗
+║              CURRENT MISSIONS            ║
+╠══════════════════════════════════════════╣
+║                                          ║
+║  [IN PROGRESS] ⚙️ Build FlowForge        ║
+║  [IN PROGRESS] 🔍 Develop QueryLens      ║
+║  [RESEARCH]     🧠 Temporal Graph AI     ║
+║  [ONGOING]      📚 Advance PhD Research  ║
+║  [SIDE QUEST]   🇪🇸 Improve Spanish      ║
+║  [DAILY QUEST]  ☕ Find More Coffee       ║
+║                                          ║
+╚══════════════════════════════════════════╝
 ```
 
 ---
@@ -333,21 +409,6 @@ My research interests include:
 - Premature optimization is bad. Ignoring performance forever is worse.
 - AI can write code. Engineers are still responsible for shipping it.
 
-
-
----
-
-## 🌱 Always Learning
-
-Currently exploring:
-
-- Advanced distributed systems.
-- High-performance backend architectures.
-- Temporal graph learning.
-- Explainable AI.
-- Blockchain governance.
-- AI-assisted software engineering.
-
 ---
 
 ## 🤝 Let's Build Something Interesting
@@ -360,13 +421,11 @@ I'm always open to:
 - Backend and distributed systems opportunities.
 - Blockchain and graph intelligence projects.
 
-<p align="center">
+<div align="center">
+
 <a href="https://mnamjoo.ir">🌐 Website</a> •
 <a href="https://www.linkedin.com/in/ramin-namjoo-4376b3198/">💼 LinkedIn</a> •
 <a href="mailto:ramin.namjoo@gmail.com">📧 Email</a>
-</p>
-
-<div align="center">
 
 ### Thanks for visiting! 👨‍💻
 
@@ -377,3 +436,31 @@ I'm always open to:
 ⭐ Feel free to explore my repositories, open issues, or contribute!
 
 </div>
+
+---
+
+<details>
+<summary>🤫 A secret for curious developers...</summary>
+
+You found the secret level!
+
+There are two types of developers:
+
+1. Those who write bugs.
+2. Those who write bugs and blame the compiler.
+
+I belong to both groups. 😎
+
+One more thing:
+
+```javascript
+while (alive) {
+    learn();
+    build();
+    debug();
+    improve();
+    drinkCoffee();
+}
+```
+
+</details>
